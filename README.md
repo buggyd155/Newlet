@@ -33,7 +33,7 @@ codesign --verify --strict --deep "$work/Newlet.app"
 ./scripts/install.sh "$work/Newlet.app"
 ```
 
-安装脚本将 App 放在当前用户的「应用程序」文件夹，并注册访达扩展。打开 App 后可以在「通用」中查看扩展状态。需要卸载时可运行 `./scripts/uninstall.sh`。卸载会保留已导入的模板。此前安装过 SuperRight 的用户，请先用旧版的卸载脚本移走旧 App，再安装 Newlet。旧版模板和设置在这次改名中继续可用。
+安装脚本将 Newlet 放在当前用户的「应用程序」文件夹，并注册访达扩展。打开 Newlet 后，在「通用」中查看扩展状态。运行 `./scripts/uninstall.sh` 可卸载应用，已导入的模板会保留。
 
 ## 反馈与许可证
 

@@ -33,7 +33,7 @@ codesign --verify --strict --deep "$work/Newlet.app"
 ./scripts/install.sh "$work/Newlet.app"
 ```
 
-The install script places the app in your user Applications folder and registers its Finder extension. Use `./scripts/uninstall.sh` to uninstall. Your imported templates are kept. If you already installed SuperRight, use its original uninstall script before installing Newlet. Newlet can use the previous app’s templates and settings.
+The install script places Newlet in your user Applications folder and registers its Finder extension. Open Newlet and check the extension status under **通用** (General). Run `./scripts/uninstall.sh` to uninstall and keep your imported templates.
 
 ## Feedback and license
 
