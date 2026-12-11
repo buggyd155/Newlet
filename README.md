@@ -13,9 +13,9 @@
 </div>
 
 <p align="center">
-  <a href="docs/images/newlet-finder.jpg"><img src="docs/images/newlet-finder.jpg" width="760" alt="访达里的 Newlet 菜单，列出 Word、Excel、PowerPoint、纯文本和 Markdown"></a>
+  <a href="docs/images/newlet-context-menu.png"><img src="docs/images/newlet-context-menu.png" width="760" alt="完整访达窗口，右键菜单已展开「新建文件」及支持的格式"></a>
   <br>
-  <sub>访达工具栏里的 Newlet 新建文件菜单</sub>
+  <sub>在访达空白处右键，展开「新建文件」。</sub>
 </p>
 
 ## 右键，新建
@@ -26,6 +26,12 @@
 - **文本与模板**　内置 TXT 和 Markdown。常用文件可导入「模板管理」，以后每次新建就是一份带原有内容的副本。
 - **顺手操作**　也可以从访达工具栏新建，或通过右键复制当前文件夹及选中项目的完整路径。
 
+<p align="center">
+  <a href="docs/images/newlet-toolbar.png"><img src="docs/images/newlet-toolbar.png" width="760" alt="访达右上角的蓝白鼠标按钮已展开，左侧列表展示已创建的示例文件"></a>
+  <br>
+  <sub>点击右上角的蓝白鼠标按钮，也能在当前文件夹新建文件。</sub>
+</p>
+
 ## 安装
 
 1. 在 [GitHub Releases](https://github.com/buggyd155/Newlet/releases) 下载 `Newlet.dmg`。
@@ -33,7 +39,7 @@
 3. 在「通用」里点击「管理访达扩展」，确认 Newlet 的扩展已启用。
 
 <p align="center">
-  <a href="docs/images/newlet-settings.jpg"><img src="docs/images/newlet-settings.jpg" width="520" alt="Newlet 通用设置显示访达扩展已启用，并提供管理访达扩展入口"></a>
+  <a href="docs/images/newlet-settings.png"><img src="docs/images/newlet-settings.png" width="640" alt="完整的 Newlet 通用设置窗口，显示访达扩展已启用"></a>
   <br>
   <sub>打开「通用」，在这里检查访达扩展的状态。</sub>
 </p>
@@ -46,6 +52,12 @@
 - **找不到工具栏按钮？** 在访达选择「显示 → 自定义工具栏」，把「Newlet 新建文件」拖进去。窗口较窄时，按钮可能折叠在右侧的双箭头里。
 - **想把固定内容带进新文件？** 在 Newlet 的「模板管理」里导入一份现成文件，再从「新建文件」菜单选用它。
 - **iCloud 云盘里看不到新建入口？** 本机实测中，访达没有把 iCloud 云盘的当前目录提供给扩展。可以先在本地文件夹创建，再移到 iCloud 云盘。
+
+<p align="center">
+  <a href="docs/images/newlet-templates.png"><img src="docs/images/newlet-templates.png" width="640" alt="完整的 Newlet 模板管理窗口，显示导入入口和已启用的示例模板"></a>
+  <br>
+  <sub>在「模板管理」导入常用文件，之后在访达里直接新建副本。</sub>
+</p>
 
 <details>
 <summary><strong>从源码构建和卸载</strong></summary>

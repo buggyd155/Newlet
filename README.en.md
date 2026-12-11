@@ -13,9 +13,9 @@
 </div>
 
 <p align="center">
-  <a href="docs/images/newlet-finder.jpg"><img src="docs/images/newlet-finder.jpg" width="760" alt="Newlet’s Finder menu listing Word, Excel, PowerPoint, plain text, and Markdown"></a>
+  <a href="docs/images/newlet-context-menu.png"><img src="docs/images/newlet-context-menu.png" width="760" alt="Full Finder window with the New File submenu and supported formats"></a>
   <br>
-  <sub>Newlet’s New File menu in the Finder toolbar. The app interface is in Simplified Chinese.</sub>
+  <sub>Right-click an empty area in Finder and open New File. The app interface is in Simplified Chinese.</sub>
 </p>
 
 ## Create a file
@@ -26,6 +26,12 @@ Right-click an empty area in a local Finder folder, choose **新建文件** (New
 - **Text and templates**　Create plain text and Markdown files, or import a file as a template to create fresh copies of its contents.
 - **Finder shortcuts**　Create files from the toolbar, or copy the full paths of the current folder and selected items from the context menu.
 
+<p align="center">
+  <a href="docs/images/newlet-toolbar.png"><img src="docs/images/newlet-toolbar.png" width="760" alt="Newlet’s blue and white mouse button opens the file menu beside a list of example files"></a>
+  <br>
+  <sub>Click the blue and white mouse button in the toolbar to create a file in the current folder.</sub>
+</p>
+
 ## Install
 
 1. Download `Newlet.dmg` from [GitHub Releases](https://github.com/buggyd155/Newlet/releases).
@@ -33,7 +39,7 @@ Right-click an empty area in a local Finder folder, choose **新建文件** (New
 3. Under **通用** (General), click **管理访达扩展** (Manage Finder Extension) and confirm the extension is enabled.
 
 <p align="center">
-  <a href="docs/images/newlet-settings.jpg"><img src="docs/images/newlet-settings.jpg" width="520" alt="Newlet’s General settings show that the Finder extension is enabled"></a>
+  <a href="docs/images/newlet-settings.png"><img src="docs/images/newlet-settings.png" width="640" alt="Full Newlet General settings window showing the Finder extension is enabled"></a>
   <br>
   <sub>Check the Finder extension status in General settings.</sub>
 </p>
@@ -46,6 +52,12 @@ Right-click an empty area in a local Finder folder, choose **新建文件** (New
 - **Missing the toolbar button?** In Finder, choose **View → Customize Toolbar** and drag in **Newlet 新建文件**. In a narrow window, it may appear in the toolbar overflow menu.
 - **Want starter content in every new file?** Import a file from **模板管理** (Template Management), then choose that template from the New File menu.
 - **Missing the menu in iCloud Drive?** On the tested Mac, Finder did not supply the iCloud Drive folder to the extension. Create the file in a local folder, then move it to iCloud Drive.
+
+<p align="center">
+  <a href="docs/images/newlet-templates.png"><img src="docs/images/newlet-templates.png" width="640" alt="Full Newlet Template Management window showing the import control and enabled example templates"></a>
+  <br>
+  <sub>Import frequently used files in Template Management, then create copies from Finder.</sub>
+</p>
 
 <details>
 <summary><strong>Build from source and uninstall</strong></summary>
