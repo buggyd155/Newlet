@@ -1,42 +1,73 @@
-# Newlet
+<div align="center">
+  <img src="docs/images/newlet-icon.png" width="96" height="96" alt="Newlet’s blue and white mouse icon">
+  <h1>Newlet</h1>
+  <p><strong>Create files from Finder’s right-click menu.</strong></p>
+  <p>Free and open source · Works offline · Apple silicon</p>
+  <p>
+    <a href="https://github.com/buggyd155/Newlet/releases"><strong>Download Newlet</strong></a>
+    &nbsp;·&nbsp;
+    <a href="#install">Installation guide</a>
+    &nbsp;·&nbsp;
+    <a href="README.md">简体中文</a>
+  </p>
+</div>
 
-[简体中文](README.md)
+<p align="center">
+  <a href="docs/images/newlet-finder.jpg"><img src="docs/images/newlet-finder.jpg" width="760" alt="Newlet’s Finder menu listing Word, Excel, PowerPoint, plain text, and Markdown"></a>
+  <br>
+  <sub>Newlet’s New File menu in the Finder toolbar. The app interface is in Simplified Chinese.</sub>
+</p>
 
-Create Word, Excel, PowerPoint, plain text, and Markdown files from Finder’s right-click menu. Import a file as a template to create a fresh copy of its contents whenever you need one.
+## Create a file
 
-The app runs offline on Apple silicon Macs. Creating the built-in office formats requires no Office installation. Use a compatible app to open and edit the new files. The interface is in Simplified Chinese.
+Right-click an empty area in a local Finder folder, choose **新建文件** (New File), and pick a format. Newlet creates the file right there and numbers duplicate names.
+
+- **Office documents**　Create Word, Excel, and PowerPoint files without installing Office. Use a compatible app to open and edit them.
+- **Text and templates**　Create plain text and Markdown files, or import a file as a template to create fresh copies of its contents.
+- **Finder shortcuts**　Create files from the toolbar, or copy the full paths of the current folder and selected items from the context menu.
 
 ## Install
 
-Download `Newlet.dmg` from [GitHub Releases](https://github.com/buggyd155/Newlet/releases), open it, and drag `Newlet.app` into Applications. Open the app, then choose **通用** (General) → **管理访达扩展** (Manage Finder Extension) to check that the extension is enabled.
+1. Download `Newlet.dmg` from [GitHub Releases](https://github.com/buggyd155/Newlet/releases).
+2. Open the disk image, drag `Newlet.app` to Applications, then open Newlet.
+3. Under **通用** (General), click **管理访达扩展** (Manage Finder Extension) and confirm the extension is enabled.
 
-The release uses a local signature and has yet to be notarized by Apple. macOS may ask for additional confirmation before opening it. Download from this project’s release page, check the published checksum, and follow Apple’s instructions if prompted. You can also build from source. This version has been tested on one Apple silicon Mac. Other Mac and macOS configurations still need testing. [Apple’s guidance on opening apps](https://support.apple.com/en-us/102445)
+<p align="center">
+  <a href="docs/images/newlet-settings.jpg"><img src="docs/images/newlet-settings.jpg" width="520" alt="Newlet’s General settings show that the Finder extension is enabled"></a>
+  <br>
+  <sub>Check the Finder extension status in General settings.</sub>
+</p>
 
-## Use
+> [!NOTE]
+> The public preview uses a local signature and has yet to be notarized by Apple. macOS may ask for additional confirmation when you first open it. Download from this repository’s release page and verify the published SHA-256 checksums, or build it on your Mac. This version has been tested on one Apple silicon Mac. [Apple’s guidance on opening apps](https://support.apple.com/en-us/102445)
 
-- Right-click an empty area in a local Finder folder, select **新建文件** (New File), and choose a format. Existing files are kept and duplicate names are numbered.
-- To use your own template, choose **模板管理** (Template Management) → **导入文件…** (Import File), or drag a file into the template list. Pick that template from the New File menu to create a copy.
-- Use the Finder toolbar for the same formats. In a narrow Finder window, the button may appear in the toolbar overflow menu.
-- Copy the current folder path or paths for selected items from the context menu.
+## Tips
 
-On the tested Mac, Finder did not expose the current iCloud Drive folder to the extension. Create the file in a local folder first, then move it to iCloud Drive.
+- **Missing the toolbar button?** In Finder, choose **View → Customize Toolbar** and drag in **Newlet 新建文件**. In a narrow window, it may appear in the toolbar overflow menu.
+- **Want starter content in every new file?** Import a file from **模板管理** (Template Management), then choose that template from the New File menu.
+- **Missing the menu in iCloud Drive?** On the tested Mac, Finder did not supply the iCloud Drive folder to the extension. Create the file in a local folder, then move it to iCloud Drive.
 
-## Build from source
+<details>
+<summary><strong>Build from source and uninstall</strong></summary>
 
-With macOS Command Line Tools installed, run the following from the extracted source directory.
+With macOS Command Line Tools installed, run the following from the source directory.
 
 ```sh
 ./scripts/test.sh
-work=$(mktemp -d "${TMPDIR:-/tmp}/finder-build.XXXXXX")
+work=$(mktemp -d "${TMPDIR:-/tmp}/newlet-build.XXXXXX")
 ./scripts/build.sh "$work"
 codesign --verify --strict --deep "$work/Newlet.app"
 ./scripts/install.sh "$work/Newlet.app"
 ```
 
-The install script places Newlet in your user Applications folder and registers its Finder extension. Open Newlet and check the extension status under **通用** (General). Run `./scripts/uninstall.sh` to uninstall and keep your imported templates.
+The install script places Newlet in your user Applications folder and registers its Finder extension. Run `./scripts/uninstall.sh` to uninstall and keep your imported templates.
 
-## Feedback and license
+</details>
 
-Open a [GitHub issue](https://github.com/buggyd155/Newlet/issues) with your macOS version, app version, and steps to reproduce the issue. Use sample files and paths when reporting a problem.
+## About the project
 
-Distributed under the [MIT License](LICENSE), with the upstream copyright notice preserved. Based on Finder Menu 1.5.6 by nikgrbn. Developed with assistance from Codex. [Upstream commit](https://github.com/nikgrbn/finder-menu/tree/3276924ec50b7e97908bf30992576352386fa75e)
+Newlet grew out of a simple need: open a folder and create an office document right there. It is maintained by [buggyd155](https://github.com/buggyd155) and developed with assistance from Codex.
+
+Questions and suggestions are welcome in [GitHub Issues](https://github.com/buggyd155/Newlet/issues). For a bug report, include your macOS version, Newlet version, and steps to reproduce the issue. Sample files and paths are enough.
+
+Newlet is released under the [MIT License](LICENSE). It is based on [Finder Menu 1.5.6](https://github.com/nikgrbn/finder-menu/tree/3276924ec50b7e97908bf30992576352386fa75e) by nikgrbn and preserves the upstream copyright notice.

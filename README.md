@@ -1,42 +1,73 @@
-# Newlet · 新建一下
+<div align="center">
+  <img src="docs/images/newlet-icon.png" width="96" height="96" alt="Newlet 的蓝白鼠标图标">
+  <h1>Newlet · 新建一下</h1>
+  <p><strong>在 Mac 访达里，右键新建文件。</strong></p>
+  <p>免费开源 · 完全离线 · Apple 芯片 Mac</p>
+  <p>
+    <a href="https://github.com/buggyd155/Newlet/releases"><strong>下载 Newlet</strong></a>
+    &nbsp;·&nbsp;
+    <a href="#安装">安装指南</a>
+    &nbsp;·&nbsp;
+    <a href="README.en.md">English</a>
+  </p>
+</div>
 
-[English](README.en.md)
+<p align="center">
+  <a href="docs/images/newlet-finder.jpg"><img src="docs/images/newlet-finder.jpg" width="760" alt="访达里的 Newlet 菜单，列出 Word、Excel、PowerPoint、纯文本和 Markdown"></a>
+  <br>
+  <sub>访达工具栏里的 Newlet 新建文件菜单</sub>
+</p>
 
-在访达的文件夹空白处右键，直接新建 Word、Excel、PowerPoint、TXT 或 Markdown。也可以把常用文件导入模板库，以后从菜单创建内容相同的副本。
+## 右键，新建
 
-应用面向 Apple 芯片 Mac，完全离线运行。生成内置的办公文件无需安装 Office。打开和编辑文件时，使用你平时用的兼容应用。
+在本地文件夹空白处右键，打开「新建文件」，选一个格式。文件就在当前文件夹里，同名时会自动加编号。
 
-## 下载和安装
+- **办公文件**　直接新建 Word、Excel、PowerPoint。创建时无需安装 Office，编辑时用你平时用的兼容应用。
+- **文本与模板**　内置 TXT 和 Markdown。常用文件可导入「模板管理」，以后每次新建就是一份带原有内容的副本。
+- **顺手操作**　也可以从访达工具栏新建，或通过右键复制当前文件夹及选中项目的完整路径。
 
-在 [GitHub Releases](https://github.com/buggyd155/Newlet/releases) 下载 `Newlet.dmg`，双击打开，把 `Newlet.app` 拖到「应用程序」文件夹。打开 App，在「通用」里点「管理访达扩展」，确认扩展已启用。
+## 安装
 
-发行包使用本地签名，尚未获得 Apple 公证。首次打开时，macOS 可能要求额外确认。请从本项目的发布页下载，核对校验值，再按 Apple 的说明处理提示。也可以按下文在自己的 Mac 上从源码构建。当前版本已在一台 Apple 芯片 Mac 上实测，其他机型和系统版本仍待验证。[Apple 的应用打开说明](https://support.apple.com/zh-cn/102445)
+1. 在 [GitHub Releases](https://github.com/buggyd155/Newlet/releases) 下载 `Newlet.dmg`。
+2. 双击打开，把 `Newlet.app` 拖到「应用程序」，然后打开 Newlet。
+3. 在「通用」里点击「管理访达扩展」，确认 Newlet 的扩展已启用。
 
-## 使用
+<p align="center">
+  <a href="docs/images/newlet-settings.jpg"><img src="docs/images/newlet-settings.jpg" width="520" alt="Newlet 通用设置显示访达扩展已启用，并提供管理访达扩展入口"></a>
+  <br>
+  <sub>打开「通用」，在这里检查访达扩展的状态。</sub>
+</p>
 
-- **新建文件**　进入普通本地文件夹，在空白处右键，选「新建文件」及所需格式。同名文件会自动编号。
-- **用自己的模板**　打开 App 的「模板管理」，点「导入文件…」或拖入一个文件。以后从右键菜单选择这个模板，就能生成一份内容相同的副本。
-- **从工具栏新建**　点击访达工具栏上的按钮。窗口较窄时，可以在右侧双箭头的「更多工具栏项」里找到它。
-- **复制路径**　在文件夹空白处右键，可复制当前文件夹路径。选择多个项目后可一次复制各自的完整路径。
+> [!NOTE]
+> 目前的公开预览版采用本地签名，尚未获得 Apple 公证。macOS 首次打开时可能需要额外确认。请从本项目的发布页下载并核对随包提供的 SHA-256，或在本机从源码构建。当前已在一台 Apple 芯片 Mac 上实测。[Apple 的应用打开说明](https://support.apple.com/zh-cn/102445)
 
-本机测试中，iCloud 云盘未提供右键入口，工具栏也取不到当前目录。可以先在本地文件夹新建，再移到 iCloud 云盘。
+## 使用小贴士
 
-## 从源码构建
+- **找不到工具栏按钮？** 在访达选择「显示 → 自定义工具栏」，把「Newlet 新建文件」拖进去。窗口较窄时，按钮可能折叠在右侧的双箭头里。
+- **想把固定内容带进新文件？** 在 Newlet 的「模板管理」里导入一份现成文件，再从「新建文件」菜单选用它。
+- **iCloud 云盘里看不到新建入口？** 本机实测中，访达没有把 iCloud 云盘的当前目录提供给扩展。可以先在本地文件夹创建，再移到 iCloud 云盘。
 
-使用 macOS Command Line Tools，在解压后的源码目录运行以下命令。
+<details>
+<summary><strong>从源码构建和卸载</strong></summary>
+
+安装 macOS Command Line Tools 后，在源码目录运行以下命令。
 
 ```sh
 ./scripts/test.sh
-work=$(mktemp -d "${TMPDIR:-/tmp}/finder-build.XXXXXX")
+work=$(mktemp -d "${TMPDIR:-/tmp}/newlet-build.XXXXXX")
 ./scripts/build.sh "$work"
 codesign --verify --strict --deep "$work/Newlet.app"
 ./scripts/install.sh "$work/Newlet.app"
 ```
 
-安装脚本将 Newlet 放在当前用户的「应用程序」文件夹，并注册访达扩展。打开 Newlet 后，在「通用」中查看扩展状态。运行 `./scripts/uninstall.sh` 可卸载应用，已导入的模板会保留。
+安装脚本将 Newlet 放在当前用户的「应用程序」文件夹，并注册访达扩展。运行 `./scripts/uninstall.sh` 可卸载应用，已导入的模板会保留。
 
-## 反馈与许可证
+</details>
 
-如遇到问题，请在 [GitHub Issues](https://github.com/buggyd155/Newlet/issues) 留下 macOS 版本、应用版本和复现步骤。路径、文件名等个人信息可以用测试数据替代。
+## 关于项目
 
-项目按 [MIT 许可证](LICENSE) 发布。基于 nikgrbn 的 Finder Menu 1.5.6，保留上游版权声明。项目使用 Codex 辅助开发。[上游固定提交](https://github.com/nikgrbn/finder-menu/tree/3276924ec50b7e97908bf30992576352386fa75e)
+Newlet 起于一个日常需求。打开文件夹后，想直接在这里新建一份办公文件。项目由 [buggyd155](https://github.com/buggyd155) 发起和维护，使用 Codex 辅助开发。
+
+遇到问题或有使用建议，欢迎提交 [GitHub Issue](https://github.com/buggyd155/Newlet/issues)。反馈问题时请附上系统版本、Newlet 版本和复现步骤，示例文件和路径可以用测试数据。
+
+项目按 [MIT 许可证](LICENSE) 发布，基于 nikgrbn 的 [Finder Menu 1.5.6](https://github.com/nikgrbn/finder-menu/tree/3276924ec50b7e97908bf30992576352386fa75e)，保留上游版权声明。
