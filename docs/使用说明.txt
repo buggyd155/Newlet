@@ -1,0 +1,16 @@
+Newlet（新建一下） 1.0.0
+
+安装
+把磁盘映像中的 Newlet.app 拖到「应用程序」文件夹。打开 App，在「通用」中选择「管理访达扩展」，确认扩展已启用。
+此版本采用本地签名，尚未获得 Apple 公证。macOS 可能要求额外确认，详见 Apple 说明 https://support.apple.com/zh-cn/102445
+也可按源码中的 README 在本机重新构建。其他 Mac 的安装和使用仍待验证。
+
+使用
+在本地访达文件夹的空白处右键，选「新建文件」，再选 Word、Excel、PowerPoint、TXT、Markdown 或自定义模板。
+在「模板管理」中导入一个文件，之后可以在访达里直接新建一份内容相同的副本。
+也可从访达工具栏进入。较窄的窗口可以点右侧双箭头查找工具栏项目。
+本机测试中，iCloud 云盘未提供当前目录。可以先在本地文件夹新建，再移到 iCloud 云盘。
+
+反馈与许可证
+欢迎在 https://github.com/buggyd155/Newlet/issues 反馈。报告问题时可用测试文件代替个人文件。
+本项目按 MIT 许可证发布。基于 nikgrbn 的 Finder Menu，App 内的「许可证…」可查看完整文本。
