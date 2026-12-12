@@ -27,7 +27,7 @@
 - **顺手操作**　也可以从访达工具栏新建，或通过右键复制当前文件夹及选中项目的完整路径。
 
 <p align="center">
-  <a href="docs/images/newlet-toolbar.png"><img src="docs/images/newlet-toolbar.png" width="760" alt="访达右上角的蓝白鼠标按钮已展开，左侧列表展示已创建的示例文件"></a>
+  <a href="docs/images/newlet-toolbar-light.png"><img src="docs/images/newlet-toolbar-light.png" width="760" alt="访达右上角的蓝白鼠标按钮已展开，左侧列表展示已创建的示例文件"></a>
   <br>
   <sub>点击右上角的蓝白鼠标按钮，也能在当前文件夹新建文件。</sub>
 </p>

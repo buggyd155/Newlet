@@ -27,7 +27,7 @@ Right-click an empty area in a local Finder folder, choose **新建文件** (New
 - **Finder shortcuts**　Create files from the toolbar, or copy the full paths of the current folder and selected items from the context menu.
 
 <p align="center">
-  <a href="docs/images/newlet-toolbar.png"><img src="docs/images/newlet-toolbar.png" width="760" alt="Newlet’s blue and white mouse button opens the file menu beside a list of example files"></a>
+  <a href="docs/images/newlet-toolbar-light.png"><img src="docs/images/newlet-toolbar-light.png" width="760" alt="Newlet’s blue and white mouse button opens the file menu beside a list of example files"></a>
   <br>
   <sub>Click the blue and white mouse button in the toolbar to create a file in the current folder.</sub>
 </p>
